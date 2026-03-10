@@ -214,6 +214,12 @@
       "enum": [
         "clan_founder",
         "clanborn",
+        "happyclanborn1",
+        "happyclanborn2",
+        "unhappyclanborn1",
+        "unhappyclanborn2",
+        "mixedclanborn1",
+        "mixedclanborn2",
         "outsider_roots1",
         "outsider_roots2",
         "halfclan1",

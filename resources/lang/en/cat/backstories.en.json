@@ -2,6 +2,12 @@
     "en": {
         "clan_founder": "m_c is one of the founding members of the Clan.",
         "clanborn": "m_c was born into the Clan where {PRONOUN/m_c/subject} currently {VERB/m_c/reside/resides}.",
+        "happyclanborn1": "m_c's first memory was of an older cat telling a story to {PRONOUN/m_c/object}. m_c is happy to be a clancat.",
+        "happyclanborn2": "m_c's first memory was of sitting with {PRONOUN/m_c/poss} parents and hearing them gush about their litter.",
+        "unhappyclanborn1": "m_c's first memory was of {PRONOUN/m_c/poss} parents arguing.",
+        "unhappyclanborn2": "m_c always felt a little bit out of place in {PRONOUN/m_c/poss} Clan.",
+        "mixedclanborn1": "m_c's first memory was hearing {PRONOUN/m_c/poss} parents argue while getting told a silly story by an older cat.",
+        "mixedclanborn2": "m_c's parents might not have been the best, but it takes a Clan to raise a kit!",
         "halfclan1": "m_c was born into the Clan, but one of {PRONOUN/m_c/poss} parents resides in another Clan.",
         "halfclan2": "m_c was born in another Clan, but chose to come to this Clan to be with {PRONOUN/m_c/poss} other parent.",
         "outsider_roots1": "m_c was born into the Clan, but one of {PRONOUN/m_c/poss} parents is an outsider that belongs to no Clan.",

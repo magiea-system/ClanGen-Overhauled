@@ -2651,6 +2651,13 @@
         "main_backstory_constraint": [
             "clan_founder",
             "clanborn",
+            "happyclanborn1",
+            "happyclanborn2",
+            "unhappyclanborn1",
+            "unhappyclanborn2",
+            "mixedclanborn1",
+            "mixedclanborn2",
+
             "halfclan1",
             "halfclan2",
             "outsider_roots1",
@@ -2977,7 +2984,13 @@
         ],
         "random_backstory_constraint": [
             "clan_founder",
-            "clanborn"
+            "clanborn",
+            "happyclanborn1",
+            "happyclanborn2",
+            "unhappyclanborn1",
+            "unhappyclanborn2",
+            "mixedclanborn1",
+            "mixedclanborn2"
         ],
         "random_living_status": [
             "living"

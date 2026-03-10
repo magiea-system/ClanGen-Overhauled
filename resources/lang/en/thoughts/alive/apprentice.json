@@ -998,7 +998,13 @@
         ],
         "random_backstory_constraint": [
             "clan_founder",
-            "clanborn"
+            "clanborn",
+            "happyclanborn1",
+            "happyclanborn2",
+            "unhappyclanborn1",
+            "unhappyclanborn2",
+            "mixedclanborn1",
+            "mixedclanborn2"
         ],
         "random_living_status": [
             "living"
