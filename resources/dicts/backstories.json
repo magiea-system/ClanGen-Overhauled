@@ -1,33 +1,39 @@
 {
     "backstory_categories": {
         "clan_founder_backstories": [
-            "clan_founder"
+            "clan_founder", "clan_founder_kit1", "clan_founder_kit2", "clan_founder_adolescent1", "clan_founder_adolescent2", "clan_founder_adolescent3", "clan_founder_young_adult1", "clan_founder_young_adult2", "clan_founder_adult1", "clan_founder_adult2", "clan_founder_senior_adult1", "clan_founder_senior_adult2", "clan_founder_senior1", "clan_founder_senior2"
         ],
         "clanborn_backstories": [
-            "clanborn"
+            "clanborn", "happyclanborn1", "happyclanborn2", "unhappyclanborn1", "unhappyclanborn2", "mixedclanborn1", "mixedclanborn2"
         ],
         "outsider_roots_backstories": [
-            "outsider_roots1", "outsider_roots2"
+            "outsider_roots1", "outsider_roots2", "outsider_roots_rumors1", "outsider_roots_rumors2", "outsider_roots_stories1", "outsider_roots_stories2"
         ],
         "half_clan_backstories": [
-            "halfclan1", "halfclan2"
+            "halfclan1", "halfclan2", "halfclan_memories1", "halfclan_memories2", "halfclan_mixed1", "halfclan_mixed2", "halfclan_rumors1", "halfclan_rumors2"
         ],
         "loner_backstories": [
             "loner1",
             "loner2",
             "loner3",
             "loner4",
+            "loner_idealist1",
+            "loner_idealist2",
+            "loner_interest1",
+            "loner_idealist2",
             "refugee2",
             "tragedy_survivor4",
             "guided3",
             "refugee5",
-            "wandering_healer2"
+            "wandering_healer2",
+            "wandering_healer_passionate1",
+            "wandering_healer_faithful1"
         ],
         "rogue_backstories": [
-            "rogue1", "rogue2", "rogue3", "refugee4", "tragedy_survivor2", "guided2", "refugee5", "wandering_healer1"
+            "rogue1", "rogue2", "rogue3", "refugee4", "tragedy_survivor2", "guided2", "refugee5", "wandering_healer1", "wandering_healer_faithful2", "rouge_social1", "rouge_social2"
         ],
         "kittypet_backstories": [
-            "kittypet1", "kittypet2", "kittypet3", "kittypet4", "refugee3", "tragedy_survivor3", "guided1", "refugee6"
+            "kittypet1", "kittypet2", "kittypet3", "kittypet4", "refugee3", "tragedy_survivor3", "guided1", "refugee6", "kittypet_abuse1", "kittypet_abuse2", "kittypet_bored1", "kittypet_bored2", "kittypet_bored3", "kittypet_lost1", "kittypet_lost2"
         ],
         "former_clancat_backstories": [
             "otherclan1",
@@ -39,21 +45,34 @@
             "disgraced2",
             "disgraced3",
             "retired_leader",
+            "retired_leader_stress1",
+            "retired_leader_stress2",
+            "bad_leader1",
+            "bad_leader2",
             "refugee1",
             "tragedy_survivor1",
             "medicine_cat",
             "guided4",
             "refugee5",
-            "stolenkit1"
+            "stolenkit1",
+            "stolenkit2",
+            "stolenkit3",
+            "former_clancat1",
+            "former_clancat2",
+            "former_clancat3",
+            "former_clancat_selfish1",
+            "former_clancat_selfish2",
+            "former_clancat_unknown1",
+            "former_clancat_unknown2"
         ],
         "healer_backstories": [
-            "medicine_cat", "wandering_healer1", "wandering_healer2"
+            "medicine_cat", "wandering_healer1", "wandering_healer2", "wandering_healer_faithful1", "wandering_healer_faithful2", "medicine_cat_passionate1", "medicine_cat_passionate2", "medicine_cat_passionate3", "wandering_healer_passionate1", "bad_medicine_cat1", "bad_medicine_cat2"
         ],
         "orphaned_backstories": [
             "orphaned1", "orphaned2", "orphaned3", "orphaned4", "orphaned5", "orphaned6"
         ],
         "abandoned_backstories": [
-            "abandoned1", "abandoned2", "abandoned3", "abandoned4"
+            "abandoned1", "abandoned2", "abandoned3", "abandoned4", "singlekit1", "singlekit2"
         ],
         "outsider_backstories": [
             "outsider1", "outsider2", "outsider3"
